@@ -9,6 +9,7 @@ import { LocationProvider } from "./components/LocationContext";
 import Orders from "./components/Orders";
 import OnSearch from "./components/OnSearch";
 import OrdersCategories from "./components/OrdersCategories";
+import Admin from "./components/Admin";
 
 
 
@@ -76,7 +77,17 @@ function App() {
       }
       
       />
+      <Route 
+      path="/dashboard"
+      element={
+        <>
+       
+        <Admin />
+
+        </>
+      }
       
+      />
 
     </Routes>
 

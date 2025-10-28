@@ -30,7 +30,7 @@ export default function OnlineDel(props) {
       const json = await res.json();
       setAllRestaurants(Array.isArray(json) ? json : []);
       setData(Array.isArray(json) ? json : []);
-      console.log('TOP_RESTAURANTS:', json);
+      // console.log('TOP_RESTAURANTS:', json);
     } catch (err) {
       console.error('fetchTopRestaurants error', err);
       setAllRestaurants([]);
